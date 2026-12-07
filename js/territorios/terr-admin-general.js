@@ -196,6 +196,3 @@ export function bindGeneralAdminEvents(refreshView, onDataChanged, superMode) {
     };
   }
 }
-```[cite: 14]
-
-¿Cuál querés subir ahora?
