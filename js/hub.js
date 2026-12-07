@@ -80,15 +80,15 @@ async function cargarModulosTerritorios() {
         revMod,
         uiMod
     ] = await Promise.all([
-        importarModuloSeguro('./Territorios/terr-state.js'),
-        importarModuloSeguro('./Territorios/terr-edificios.js'),
-        importarModuloSeguro('./Territorios/terr-manzanas.js'),
-        importarModuloSeguro('./Territorios/terr-telefonos.js'),
-        importarModuloSeguro('./Territorios/terr-salidas.js'),
-        importarModuloSeguro('./Territorios/terr-estadisticas.js'),
-        importarModuloSeguro('./Territorios/terr-admin.js'),
-        importarModuloSeguro('./Territorios/terr-revision-anual.js'),
-        importarModuloSeguro('./Territorios/terr-ui-helpers.js')
+        importarModuloSeguro('./territorios/terr-state.js'),
+        importarModuloSeguro('./territorios/terr-edificios.js'),
+        importarModuloSeguro('./territorios/terr-manzanas.js'),
+        importarModuloSeguro('./territorios/terr-telefonos.js'),
+        importarModuloSeguro('./territorios/terr-salidas.js'),
+        importarModuloSeguro('./territorios/terr-estadisticas.js'),
+        importarModuloSeguro('./territorios/terr-admin.js'),
+        importarModuloSeguro('./territorios/terr-revision-anual.js'),
+        importarModuloSeguro('./territorios/terr-ui-helpers.js')
     ]);
 
     const hayAlguno = Boolean(
